@@ -1,4 +1,4 @@
-baseURL = "https://你的项目名.vercel.app/"
+baseURL = "https://my-blog-azure-two-83.vercel.app"
 languageCode = "zh-cn"
 title = "T1ger 的安全笔记"
 theme = "PaperMod"
